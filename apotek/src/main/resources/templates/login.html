@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="card-container" style="max-width: 450px;">
+
+    <h2 class="title">Login</h2>
+
+    <div class="form-card">
+
+        <form th:action="@{/login}" method="post">
+
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit" class="btn btn-save" style="width:100%;">Login</button>
+
+        </form>
+
+    </div>
+
+    <p style="margin-top:18px; text-align:center;">
+        Belum punya akun?
+        <a href="/registrasi" style="color:#1c7ed6; font-weight:600;">Daftar di sini</a>
+    </p>
+
+</div>
+
+</body>
+</html>

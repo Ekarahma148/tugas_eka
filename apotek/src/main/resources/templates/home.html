@@ -1,0 +1,29 @@
+<link rel="stylesheet" th:href="@{/css/style.css}">
+
+<div class="card-container">
+
+    <h2 class="title">List Obat</h2>
+
+    <a href="/add-obat" class="btn btn-add">+ Add Obat</a>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Description</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr th:each="obat : ${listObat}">
+            <td th:text="${obat.id}"></td>
+            <td th:text="${obat.namaObat}"></td>
+            <td th:text="${obat.price}"></td>
+            <td th:text="${obat.description}"></td>
+            <td>
+                <a th:href="@{/delete(id=${obat.id})}" class="btn btn-delete">Delete</a>
+            </td>
+        </tr>
+    </table>
+
+</div>

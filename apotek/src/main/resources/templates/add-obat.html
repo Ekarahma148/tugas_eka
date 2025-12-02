@@ -1,0 +1,28 @@
+<link rel="stylesheet" th:href="@{/css/style.css}">
+
+<div class="card-container">
+
+    <h2 class="title">Add Obat</h2>
+
+    <div class="form-card">
+
+        <form th:action="@{/add-obat}" method="post">
+
+            <label>Name:</label>
+            <input type="text" th:field="${obat.namaObat}" placeholder="Enter obat name">
+
+            <label>Price:</label>
+            <input type="text" th:field="${obat.price}" placeholder="Enter price">
+
+            <label>Description:</label>
+            <textarea th:field="${obat.description}" placeholder="Enter obat description"></textarea>
+
+            <button type="submit" class="btn btn-save">Save</button>
+        </form>
+
+    </div>
+
+    <br>
+    <a href="/home" class="btn btn-back">Back to List</a>
+
+</div>
